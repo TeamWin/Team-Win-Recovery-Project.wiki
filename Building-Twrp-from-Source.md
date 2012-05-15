@@ -1,0 +1,1 @@
+http://rootzwiki.com/topic/23903-how-to-compile-twrp-from-source/
